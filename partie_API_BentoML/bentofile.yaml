@@ -1,0 +1,23 @@
+# Nom et chemin du service BentoML à exécuter
+service: "service.py:SeattleEnergyService"
+
+# Métiquettes (labels) pour identifier le projet
+labels:
+  owner: seattle-energy-team
+  project: openclassrooms-p6
+
+# Fichiers indispensables à inclure dans le paquet final (API + Modèle + Interface)
+include:
+  - "service.py"
+  - "app.py"
+  - "best_model.joblib"
+
+# Dépendances Python nécessaires pour faire tourner le modèle, l'API et Streamlit
+python:
+  packages:
+    - scikit-learn
+    - pandas
+    - numpy
+    - joblib
+    - requests
+    - streamlit
