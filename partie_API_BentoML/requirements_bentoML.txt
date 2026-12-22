@@ -1,6 +1,0 @@
-bentoml
-scikit-learn
-pandas
-numpy
-joblib
-
